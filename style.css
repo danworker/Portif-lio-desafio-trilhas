@@ -3,51 +3,56 @@
 
 
 body {
-        min-height: 100vh; 
-        background-image: url('assets/fundo-inicio.jpeg');
+     min-height: 100vh; 
+     background-image: url('assets/fundo-inicio.jpeg');
         background-size: cover;                  
         background-position: center;             
         background-repeat: no-repeat;            
         background-attachment: fixed;            
         margin: 0; 
         font-family: "Merriweather Sans", sans-serif;
+        padding-bottom: 30px;
     
 }
 
-        
+html, body {
+    overflow: hidden;
+    height: 100%;
 
-.container{
+}
+
+.container {
         display: flex;
         flex-direction: column;
         align-items: center;
-        justify-content: center;
+        justify-content: flex-start;
         width: 588px;
-        height: 560px;
-        margin: 100px auto 0 auto;
+        height: auto;
+        margin: 30px auto 0 auto;
     
 }
-.box{
+
+.box {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     padding: 25px;
     width: 588px;
-    height: 224px;
+    height: auto;
     box-sizing: border-box;
+}
 
- }
 
-
-img
-{
+img {
     height: 135px;
     width: 133px; 
     border-radius: 50%;
     border: 4px solid #39ac4880;
+    object-fit: cover;
 }
 
-p{
+p {
 
     text-align: center;
     font-family: inherit;
@@ -66,15 +71,14 @@ p{
     font-size: 20px;
     font-weight: 400;
     color: white;
-    margin-bottom: 50px;
+    margin-bottom: 20px;
 }
 
 .botao-link{
     display: inline-block;
     text-decoration: none; 
     font-family: inherit;
-    font-weight: 500px;
-    font-style: medium;
+    font-weight: 500;
     text-align: center;
     width: 540px;
     height: 30px;
@@ -88,26 +92,14 @@ p{
     gap: 6px;
 }
 
-#39ac4880{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    left: 100px;
-    padding: 24px;
-    gap: 16px;
-    width: 588px;
-    height: 260px;
-}
 
 .botao-link:hover {
     background-color: #39ac4880;
     transform:translateY(-2px);
 }
 
-.direct img{
-    margin-top: 57px;
+.direct img {
+    margin-top: 10px;
     margin-bottom: 0px;
     border: 2px solid #39ac4880;
     height: 40px;
@@ -115,31 +107,41 @@ p{
     object-fit: contain;
 }
 
-h1{
+h1 {
     text-align: center;
     font-family: inherit;
     font-size: 25px;
     color: white;
     width: 540px;
-    height: 115px;
+    height: auto;
     border-radius: 8px;
-    padding: 16px 24px 16px 24px;
+    padding: 8px 24px;
 
 }
-.sobremim{
+
+.sobremim {
+    display: flex;
+    align-items: center;          /* centraliza o texto na vertical */
+    justify-content: center;      /* centraliza o texto na horizontal */
+    box-sizing: border-box;
+    width: 510px;
+    height: auto;                 /* era 70%: a caixa se ajusta ao texto */
+    padding: 50px;                /* espaço entre o texto e a borda */
+    margin: 0;                    /* o "p" tem margem por padrão */
     text-align: center;
     font-family: inherit;
-    width: 510px;
-    height: 70%;
-    position: relative;
-    right: 10px;
     font-size: 16px;
     font-weight: 400;
-    color:rgb(255, 255, 255);
+    color: #1a1a1a;
+    background-color: rgba(255, 255, 255, 0.4);   /* fundo esbranquiçado */
+    border: 2px solid white;                       /* borda branca */
+    border-radius: 8px;                            /* cantos arredondados */
+    margin-bottom: 40px;
 }
-.voltar{
-    font-family: inherit;.
-    color: #39ac4880;
+
+.voltar {
+    font-family: inherit;
+    color: #ffffff;
     margin-bottom: 0%;
     margin-top: 45px;
     font-weight: 400;
