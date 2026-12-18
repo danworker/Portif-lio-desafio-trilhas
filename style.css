@@ -1,5 +1,8 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 
 
 body {
@@ -10,7 +13,8 @@ body {
         background-repeat: no-repeat;            
         background-attachment: fixed;            
         margin: 0; 
-        font-family: "Merriweather Sans", sans-serif;
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
         padding-bottom: 30px;
     
 }
@@ -59,26 +63,26 @@ p {
     width: 181px;
     height: auto;
     font-size: 18px;
-    font-weight: 500;
     color: white;
+    font-weight: 620;
 }
 
-.description{
+.description {
     text-align: center;
     font-family: inherit;
     width: 348px;
     height: auto;
     font-size: 20px;
-    font-weight: 400;
+    font-weight: 500;
     color: white;
-    margin-bottom: 20px;
+    margin-bottom: 8px;
 }
 
-.botao-link{
+.botao-link {
     display: inline-block;
     text-decoration: none; 
     font-family: inherit;
-    font-weight: 500;
+    font-weight: 600;
     text-align: center;
     width: 540px;
     height: 30px;
@@ -115,7 +119,8 @@ h1 {
     width: 540px;
     height: auto;
     border-radius: 8px;
-    padding: 8px 24px;
+    padding: 8px 8px;
+    margin-bottom: 7px;
 
 }
 
@@ -126,12 +131,11 @@ h1 {
     box-sizing: border-box;
     width: 510px;
     height: auto;                 /* era 70%: a caixa se ajusta ao texto */
-    padding: 50px;                /* espaço entre o texto e a borda */
-    margin: 0;                    /* o "p" tem margem por padrão */
+    padding: 50px;                /* o paggin é o espaço entre o texto e a borda */                 
     text-align: center;
     font-family: inherit;
     font-size: 16px;
-    font-weight: 400;
+    font-weight: 500;
     color: #1a1a1a;
     background-color: rgba(255, 255, 255, 0.4);   /* fundo esbranquiçado */
     border: 2px solid white;                       /* borda branca */
@@ -139,14 +143,7 @@ h1 {
     margin-bottom: 40px;
 }
 
-.voltar {
-    font-family: inherit;
-    color: #ffffff;
-    margin-bottom: 0%;
-    margin-top: 45px;
-    font-weight: 400;
 
-}
 
 .window {
     display: flex;
@@ -205,4 +202,22 @@ background-color: none;
     flex-direction: column;
     align-items: center;
     width: 100%;
+}
+
+.voltar {
+    font-family: inherit;
+    color: #ffffff;
+    margin-bottom: 0%;
+    margin-top: 29px;
+    font-weight: 600;
+
+}
+
+.voltar-certificados {
+    margin-top: 165px;   /* aumenta para descer mais */
+}
+
+.voltar-SobreMim {
+    margin-top: 151px;
+
 }
