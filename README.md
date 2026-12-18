@@ -1,8 +1,8 @@
 # Portfólio | Dan de Almeida
 
-Meu portfólio pessoal, criado como desafio do programa **Trilhas**. Ele reúne um pouco sobre mim, os projetos que desenvolvi e meus certificados.
+Este é o meu portfólio pessoal, criado como desafio do programa **Trilhas**. Ele reúne um pouco sobre mim, os projetos que desenvolvi e meus certificados.
 
-🔗 **Veja o site no ar:** https://dans-portifolio-13.vercel.app
+ **Veja o site no ar:** https://dans-portifolio-13.vercel.app
 
 ## Sobre o projeto
 
